@@ -1,0 +1,32 @@
+# ==========================================================
+# Model Configuration
+# ==========================================================
+
+model:
+
+  # Model architecture
+  name: "RESNet"
+
+  # Input image properties
+  input_channels: 3
+  input_size: 224
+  # Number of output classes
+  num_classes: 2
+
+  # Class names
+  classes:
+    - Cat
+    - Dog
+
+  # Use ImageNet pretrained weights?
+  pretrained: false
+
+  # Dropout probability
+  dropout: 0.5
+
+  # Device to use
+  device: "auto"
+
+  # Save model information
+  save_dir: "models/saved_models"
+  checkpoint_dir: "models/checkpoints"

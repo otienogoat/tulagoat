@@ -1,0 +1,71 @@
+# ==========================================================
+# Training Configuration
+# ==========================================================
+
+training:
+
+  # Number of training epochs
+  epochs: 20
+
+  # Batch size
+  batch_size: 32
+
+  # Learning rate
+  learning_rate: 0.001
+
+  # Optimizer
+  optimizer: "Adam"
+
+  # Loss function
+  loss_function: "CrossEntropyLoss"
+
+  # Weight decay (L2 Regularization)
+  weight_decay: 0.0005
+
+  # Random seed for reproducibility
+  random_seed: 42
+
+  # Save the best model only
+  save_best_model: true
+
+  # Save checkpoint every N epochs
+  checkpoint_interval: 5
+
+# ==========================================================
+# Learning Rate Scheduler
+# ==========================================================
+
+scheduler:
+
+  enabled: true
+
+  type: "StepLR"
+
+  step_size: 7
+
+  gamma: 0.1
+
+# ==========================================================
+# Early Stopping
+# ==========================================================
+
+early_stopping:
+
+  enabled: true
+
+
+  patience: 5
+
+  min_delta: 0.001
+
+# ==========================================================
+# Logging
+# ==========================================================
+
+logging:
+
+  log_interval: 10
+
+  tensorboard: true
+
+  log_dir: "logs"
